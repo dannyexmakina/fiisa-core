@@ -1,0 +1,15 @@
+version: 1
+
+cache:
+  limit: 10GB
+
+requirement:
+  tools: [bash]
+
+prerun:
+  - name: prerun
+    run: [bash, ./prerun.sh]
+
+steps:
+  - name: step1
+    run: [bash, ./step1.sh]
