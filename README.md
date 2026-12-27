@@ -10,6 +10,32 @@ A CLI that executes declared steps. The command name is `fiisa`.
 
 ### Installation
 
+#### Homebrew (macOS / Linux)
+
+```
+brew tap dannyexmakina/tap
+brew install fiisa
+```
+
+#### Binary (Linux, etc.)
+
+```
+curl -LO https://github.com/dannyexmakina/fiisa-core/releases/download/v0.1.0/fiisa_0.1.0_linux_amd64.tar.gz
+tar xzf fiisa_0.1.0_linux_amd64.tar.gz
+install -m 0755 fiisa ~/.local/bin/
+```
+
+For `arm64` or other platforms, see the Releases page.
+
+#### Binary (Windows / PowerShell)
+
+```
+Invoke-WebRequest -Uri "https://github.com/dannyexmakina/fiisa-core/releases/download/v0.1.0/fiisa_0.1.0_windows_amd64.zip" -OutFile fiisa.zip
+Expand-Archive fiisa.zip -DestinationPath $env:USERPROFILE\bin
+```
+
+#### Go
+
 ```
 go install github.com/dannyexmakina/fiisa-core/cmd/fiisa@latest
 ```
@@ -85,6 +111,32 @@ https://github.com/dannyexmakina/fiisa-subcommand
 宣言したステップを実行する CLI。コマンド名は `fiisa`。
 
 ### インストール
+
+#### Homebrew (macOS / Linux)
+
+```
+brew tap dannyexmakina/tap
+brew install fiisa
+```
+
+#### バイナリ (Linux など)
+
+```
+curl -LO https://github.com/dannyexmakina/fiisa-core/releases/download/v0.1.0/fiisa_0.1.0_linux_amd64.tar.gz
+tar xzf fiisa_0.1.0_linux_amd64.tar.gz
+install -m 0755 fiisa ~/.local/bin/
+```
+
+`arm64` やその他のプラットフォームは Releases ページを参照。
+
+#### バイナリ (Windows / PowerShell)
+
+```
+Invoke-WebRequest -Uri "https://github.com/dannyexmakina/fiisa-core/releases/download/v0.1.0/fiisa_0.1.0_windows_amd64.zip" -OutFile fiisa.zip
+Expand-Archive fiisa.zip -DestinationPath $env:USERPROFILE\bin
+```
+
+#### Go
 
 ```
 go install github.com/dannyexmakina/fiisa-core/cmd/fiisa@latest
